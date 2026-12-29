@@ -1,0 +1,5 @@
+USE latihan_oop;
+INSERT INTO artikel (judul, isi)
+SELECT CONCAT('Artikel uji ', a.n * 5 + b.n), 'Data uji pagination'
+FROM (SELECT 0 n UNION SELECT 1 UNION SELECT 2 UNION SELECT 3 UNION SELECT 4) a,
+     (SELECT 1 n UNION SELECT 2 UNION SELECT 3 UNION SELECT 4 UNION SELECT 5) b;
